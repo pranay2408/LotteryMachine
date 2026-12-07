@@ -1,0 +1,250 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Andhra Lottery - Official Draw Machine</title>
+
+    <link rel="stylesheet" href="{% static 'lottery/style.css' %}">
+</head>
+
+<body>
+
+<div class="page" id="lotteryPage">
+
+    <!-- HEADER -->
+
+    <header class="office-sign">
+        <div class="sign-decoration">✦</div>
+
+        <h1>ANDHRA LOTTERY</h1>
+
+        <h3>HEAD OFFICE • DRAW DEPARTMENT</h3>
+
+        <p>ADVANCED DIGITAL LOTTERY MACHINE</p>
+    </header>
+
+    <main class="machine">
+
+        <!-- 3D LOTTERY DRUM -->
+
+        <section class="drum-section">
+
+            <div class="metal-support left-support"></div>
+            <div class="metal-support right-support"></div>
+
+            <div class="drum-base">
+                <span>ANDHRA LOTTERY DRAW</span>
+            </div>
+
+            <div class="glass-drum" id="glassDrum">
+
+                <div class="drum-inner"></div>
+
+                <div class="glass-reflection"></div>
+
+                <div class="glass-highlight"></div>
+
+                <div class="balls-container" id="lotteryBalls"></div>
+
+                <div class="drum-center"></div>
+
+            </div>
+
+        </section>
+
+        <!-- MACHINE CABINET -->
+
+        <section class="cabinet">
+
+            <div class="cabinet-top">
+                <span>ANDHRA LOTTERY EQUIPMENT</span>
+            </div>
+
+            <!-- NUMBER DISPLAY -->
+
+            <div class="cabinet-row">
+
+                <div class="wheel-column">
+
+                    <div class="mechanical-wheel" id="numberWheel"></div>
+
+                    <span class="wheel-caption">NUMBER WHEEL</span>
+
+                </div>
+
+                <div class="result-section">
+
+                    <div class="result-heading">
+                        ANDHRA LOTTERY NUMBER DISPLAY
+                    </div>
+
+                    <div class="digit-window" id="digitDisplay">
+
+                        <div class="digit"><span>0</span></div>
+                        <div class="digit"><span>0</span></div>
+                        <div class="digit"><span>0</span></div>
+                        <div class="digit"><span>0</span></div>
+                        <div class="digit"><span>0</span></div>
+
+                    </div>
+
+                    <div class="result-footer">
+                        FINAL LOTTERY NUMBER
+                    </div>
+
+                </div>
+
+                <div class="curtain-section">
+                    <div class="curtain"></div>
+                </div>
+
+            </div>
+
+            <!-- ALPHABET WHEEL -->
+
+            <div class="cabinet-row">
+
+                <div class="wheel-column">
+
+                    <div class="mechanical-wheel" id="alphabetWheel"></div>
+
+                    <span class="wheel-caption">ALPHABET WHEEL</span>
+
+                </div>
+
+                <div class="curtain-section wide">
+                    <div class="curtain"></div>
+                </div>
+
+            </div>
+
+            <!-- BALL WHEEL -->
+
+            <div class="cabinet-row">
+
+                <div class="wheel-column">
+
+                    <div class="mechanical-wheel" id="ballWheel"></div>
+
+                    <span class="wheel-caption">BALL SELECTOR</span>
+
+                </div>
+
+                <div class="curtain-section wide">
+                    <div class="curtain"></div>
+                </div>
+
+            </div>
+
+            <div class="cabinet-bottom"></div>
+
+        </section>
+
+    </main>
+
+    <!-- CONTROL PANEL -->
+
+    <section class="control-panel">
+
+        <div class="control-title">
+
+            <h2>ANDHRA LOTTERY MACHINE CONTROL PANEL</h2>
+
+            <p>Enter your five-digit number to operate the machine</p>
+
+        </div>
+
+        <div class="input-group">
+
+            <label for="userNumber">
+                ENTER LOTTERY NUMBER
+            </label>
+
+            <input
+                type="text"
+                id="userNumber"
+                maxlength="5"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="00000"
+            >
+
+        </div>
+
+        <!-- CONTROL BUTTONS -->
+
+        <div class="control-buttons">
+
+            <button
+                id="startBtn"
+                onclick="startLottery()">
+
+                ▶ START MACHINE
+
+            </button>
+
+            <button
+                id="stopBtn"
+                onclick="stopLottery()"
+                disabled>
+
+                ■ STOP MACHINE
+
+            </button>
+
+            <button
+                id="resetBtn"
+                onclick="resetLottery()">
+
+                ↻ RESET
+
+            </button>
+
+            <button
+                id="fullscreenBtn"
+                onclick="toggleFullscreen()">
+
+                ⛶ FULL SCREEN
+
+            </button>
+
+        </div>
+
+        <!-- MACHINE STATUS -->
+
+        <div class="machine-status">
+
+            <span class="status-light" id="statusLight"></span>
+
+            <span id="status">
+                MACHINE READY
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>ANDHRA LOTTERY DRAW MACHINE</p>
+
+        <small>
+            Demonstration interface • Not an official lottery system
+        </small>
+
+    </footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script src="{% static 'lottery/script.js' %}"></script>
+
+</body>
+</html>
